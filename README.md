@@ -15,7 +15,8 @@ Appendix A of the article describes each script; Appendix B describes the certif
 Author: Abdelhamid Taieb Zaidi, Department of Mathematics, College of Science, Qassim University
 (ORCID [0000-0003-1305-4959](https://orcid.org/0000-0003-1305-4959)).
 To cite this repository, use the metadata in `CITATION.cff` or the Zenodo DOI [10.5281/zenodo.24402577](https://doi.org/10.5281/zenodo.24402577),
-which always resolves to the latest release. Each release also has its own DOI on Zenodo.
+which always resolves to the latest release. Each release also has its own DOI on Zenodo:
+v1.0.2 is [10.5281/zenodo.24631710](https://doi.org/10.5281/zenodo.24631710), the version cited in the article.
 
 ## Changes in v1.0.2
 
