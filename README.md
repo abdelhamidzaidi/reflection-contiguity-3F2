@@ -1,19 +1,28 @@
 # Reflection, Contiguity and a Uniqueness Classification for the Hypergeometric Family 3F2(1−α, 1, 2α; α+1, 2α+1; 1)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24402578.svg)](https://doi.org/10.5281/zenodo.24402578)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24402577.svg)](https://doi.org/10.5281/zenodo.24402577)
 
 Python code accompanying the article
 
 > A. T. Zaidi, *Reflection, Contiguity and a Uniqueness Classification for a Functional System
-> Satisfied by the Hypergeometric Family 3F2(1−α, 1, 2α; α+1, 2α+1; 1)*, submitted to *Mathematics* (MDPI).
+> Satisfied by the Hypergeometric Family 3F2(1−α, 1, 2α; α+1, 2α+1; 1)*, submitted for publication.
 
 The scripts reproduce every table, figure, numerical check and symbolic certificate of the article.
-Equation, theorem and table numbers in the comments refer to the manuscript.
-Appendix A of the article describes each script; Appendix B describes the certificate of Proposition 1.
+Equation, theorem and table numbers in the comments follow the first version of the manuscript, in
+which results of each type were numbered consecutively; later versions number results by section.
+Appendix A of the article describes each script; Appendix B describes the certificate of the Thomae-orbit proposition.
 
 Author: Abdelhamid Taieb Zaidi, Department of Mathematics, College of Science, Qassim University
 (ORCID [0000-0003-1305-4959](https://orcid.org/0000-0003-1305-4959)).
-To cite this repository, use the metadata in `CITATION.cff` or the Zenodo DOI [10.5281/zenodo.24402578](https://doi.org/10.5281/zenodo.24402578) (release v1.0.1).
+To cite this repository, use the metadata in `CITATION.cff` or the Zenodo DOI [10.5281/zenodo.24402577](https://doi.org/10.5281/zenodo.24402577),
+which always resolves to the latest release. Each release also has its own DOI on Zenodo.
+
+## Changes in v1.0.2
+
+Figures 1-3 were redrawn: a colour-blind-safe palette with distinct marker shapes, a horizontal offset
+and an inset against overlapping markers, explanatory annotations in each panel, and TrueType fonts
+embedded in the PDF files. The computed values, the printed outputs in `output/` and the floor counts
+are unchanged.
 
 ## Contents
 
