@@ -66,15 +66,16 @@ def panel_a(ax, alpha=mp.mpf("0.7"), ts=(-0.3, 0.3), jrange=range(-4, 9)):
                 xy=(x0 + 0.25, u[i0] + 0.3 * w[i0] + 0.05), xytext=(3.0, 1.6),
                 fontsize=7, ha="left", va="center", color="0.15",
                 arrowprops=dict(arrowstyle="->", color="0.3", lw=0.6, shrinkB=2))
-    ax.text(x0, -1.75, r"$\beta=2\alpha$", fontsize=7.5, ha="center", va="bottom", color="0.15")
+    ax.text(x0, -2.05, r"$\beta=2\alpha$", fontsize=7.5, ha="center", va="bottom", color="0.15")
 
-    ax.text(9.7, -1.0,
+    ax.text(0.965, 0.045,
             "all three sequences satisfy\ncontiguity, reflection\nand decay",
-            fontsize=6.8, ha="right", va="center", color="0.25",
-            bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="0.75", lw=0.5))
+            transform=ax.transAxes, fontsize=6.8, ha="right", va="bottom",
+            multialignment="left", color="0.25",
+            bbox=dict(boxstyle="round,pad=0.3", fc="white", ec="0.75", lw=0.5))
 
     ax.set_xlim(-3.1, 10.0)
-    ax.set_ylim(-1.8, 4.5)
+    ax.set_ylim(-2.1, 4.5)
     ax.set_xlabel(r"$\beta\in 2\alpha+\mathbb{Z}$")
     ax.set_ylabel("value")
     ax.set_title(r"(a) $\alpha=0.7$: a line of solutions")
